@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+{% block content %}
+<div style="background:#495E57; color:#fff; padding:60px 40px; display:flex; justify-content:space-between; align-items:center;">
+    <div>
+        <h1 style="font-size:52px; color:#F4CE14;">Little Lemon</h1>
+        <h2 style="font-size:32px; margin-bottom:16px;">Chicago</h2>
+        <p style="max-width:400px; line-height:1.7;">We are a family-owned Mediterranean restaurant, focused on traditional recipes served with a modern twist.</p>
+        <a href="{% url 'reservations' %}" style="display:inline-block; margin-top:24px; background:#F4CE14; color:#333; padding:12px 28px; border-radius:8px; font-weight:700; text-decoration:none;">Reserve a Table</a>
+    </div>
+    <div style="font-size:120px;">🍋</div>
+</div>
+<section style="padding:60px 40px;">
+    <h2 style="font-size:36px; color:#495E57; margin-bottom:32px;">This Week's Specials</h2>
+    <div style="display:flex; gap:24px; flex-wrap:wrap;">
+        <div style="background:#f9f9f9; border-radius:16px; padding:24px; width:200px; text-align:center;">
+            <div style="font-size:48px;">🥗</div>
+            <h3 style="margin:12px 0 8px;">Greek Salad</h3>
+            <p style="color:#EE9972; font-weight:700;">$12.00</p>
+        </div>
+        <div style="background:#f9f9f9; border-radius:16px; padding:24px; width:200px; text-align:center;">
+            <div style="font-size:48px;">🍞</div>
+            <h3 style="margin:12px 0 8px;">Bruschetta</h3>
+            <p style="color:#EE9972; font-weight:700;">$5.00</p>
+        </div>
+        <div style="background:#f9f9f9; border-radius:16px; padding:24px; width:200px; text-align:center;">
+            <div style="font-size:48px;">🐟</div>
+            <h3 style="margin:12px 0 8px;">Grilled Fish</h3>
+            <p style="color:#EE9972; font-weight:700;">$20.00</p>
+        </div>
+        <div style="background:#f9f9f9; border-radius:16px; padding:24px; width:200px; text-align:center;">
+            <div style="font-size:48px;">🍋</div>
+            <h3 style="margin:12px 0 8px;">Lemon Dessert</h3>
+            <p style="color:#EE9972; font-weight:700;">$8.00</p>
+        </div>
+    </div>
+</section>
+{% endblock %}
